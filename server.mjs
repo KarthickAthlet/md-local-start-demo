@@ -15,7 +15,7 @@ const page = () => `<!doctype html>
 <body>
   <main>
     <h1>Local start demo</h1>
-    <p>Rendered by <code>npm run start</code> at request time.</p>
+    <p>Rendered by <code>npm run start</code> for the local-build demo.</p>
     <p id="clock">Loading…</p>
   </main>
   <script src="/app.js" defer></script>
